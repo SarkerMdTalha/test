@@ -4,6 +4,6 @@ driver = webdriver.Chrome()
 
 driver.get("https://www.google.com") 
 
-assert "Google" in driver.title 
+assert "Google1" in driver.title 
 
 driver.quit()
